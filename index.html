@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Growing Landing</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<main class="portfolio"><small>GROWING LANDING / PORTFOLIO</small>
+    <h1>Мои проекты</h1>
+    <p>Примеры моих работ и веб-приложений.</p><input id="search" type="search" placeholder="Поиск — лабораторная №13"
+                                                      aria-label="Поиск проектов" disabled>
+    <div class="categories">
+        <button class="category active" data-category="all">Все</button>
+        <button class="category" data-category="landing">Лендинги</button>
+        <button class="category" data-category="shop">Магазины</button>
+        <button class="category" data-category="app">Приложения</button>
+    </div>
+    <div class="filters"><label>Технологии<select id="tech">
+        <option value="all">Все технологии</option>
+        <option>HTML</option>
+        <option>CSS</option>
+        <option>JavaScript</option>
+        <option>React</option>
+    </select></label><label>Сортировка<select id="sort">
+        <option value="default">По умолчанию</option>
+        <option value="name-asc">По названию</option>
+        <option value="rating-desc">По рейтингу</option>
+        <option value="year-desc">Сначала новые</option>
+    </select></label></div>
+    <p id="count" aria-live="polite"></p>
+    <div id="projects-list" class="projects-list"></div>
+    <div id="empty-state" class="hidden"><h2>Проекты не найдены</h2>
+        <p>Попробуйте изменить фильтры.</p></div>
+    <button id="show-more">Показать ещё</button>
+</main>
+</body>
+</html>
